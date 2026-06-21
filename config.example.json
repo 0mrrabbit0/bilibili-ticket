@@ -1,0 +1,16 @@
+{
+  "cookie": "",
+  "project_id": 0,
+  "screen_id": 0,
+  "sku_id": 0,
+  "pay_money": 0,
+  "count": 1,
+  "buyer_id": null,
+  "buyer_ids": [],
+  "contact_tel": "",
+  "sale_time": null,
+  "concurrency": 3,
+  "proxies": [],
+  "max_attempts": 500,
+  "interval": 1.0
+}

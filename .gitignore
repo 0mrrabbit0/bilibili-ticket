@@ -1,0 +1,40 @@
+# Collaboration artifacts
+.cc-collab/
+AGENTS.md
+
+# Config (contains user credentials)
+config.json
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+engine/build/
+engine/dist/
+*.spec
+
+# Node
+node_modules/
+dist/
+
+# Tauri
+src-tauri/target/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Local AI tooling
+.claude/
+.codex/
+.agents/
